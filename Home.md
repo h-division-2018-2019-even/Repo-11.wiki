@@ -1,10 +1,12 @@
-# Introduction
+# Pertinent Information
+
+## Introduction
 With the advancement in science and technology excavation is a major part that plays role which helps us to study the archaeological sites, unknown places soil
-# Existing solutions to the given problem
+## Existing solutions to the given problem
 Below are some of the existing solutions to the given problem
-# DIY Projects
-# Mechanisms
-# Table of components/parts:
+## DIY Projects
+## Mechanisms
+##Table of components/parts:
 
 
 
