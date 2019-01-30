@@ -14,6 +14,6 @@ Below are some of the existing solutions to the given problem
 | ------------- | ------------------------ |-----------|-------|
 | Wheels/       | Content Cell             |           |       |
 | Content Cell  | Content Cell             |           |       |
-# Description of the components used
-# Market solutions available
-# References
+## Description of the components used
+## Market solutions available
+## References
