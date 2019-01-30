@@ -4,6 +4,10 @@
 With the advancement in science and technology excavation is a major part that plays role which helps us to study the archaeological sites, unknown places soil
 ## Existing solutions to the given problem
 Below are some of the existing solutions to the given problem
+Mini Evacuation Robot: It is more safer to remove material from point A to point B without going to the caution area.
+Mini Exavactor: Mini Digger
+Mining Drozer : Moves material from one point to another.
+https://www.youtube.com/watch?v=FQZZBF3viI4
 ## DIY Projects
 ## Mechanisms
 ##Table of components/parts:
