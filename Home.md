@@ -4,35 +4,42 @@
 With the advancement in science and technology excavation is a major part that plays role which helps us to study the archaeological sites, unknown places soil
 ## Existing solutions to the given problem
 Below are some of the existing solutions to the given problem
-Mini Evacuation Robot: It is more safer to remove material from point A to point B without going to the caution area.
-Mini Exavactor: Mini Digger
-Mining Drozer : Moves material from one point to another.
-https://www.youtube.com/watch?v=FQZZBF3viI4
 ## DIY Projects
-1. Bluetooth Controlled Arduino Grabber Exacvation Robot
-https://www.youtube.com/watch?v=DY3uYSDCkQk
-
-2. Robotic Arm 4 Axis
-https://www.youtube.com/watch?v=bYcbU8aQ2Js
-
-3. WiFi Robotic Car 
-https://www.youtube.com/watch?v=2AL7HfiRlp4
-
-4. Bluetooth Controlled Robot 
-https://www.youtube.com/watch?v=uT3VVw_Hr0w
-
-5. Excavation Robot 
-https://www.youtube.com/watch?v=EBHRuSQcqbc
 ## Mechanisms
-##Table of components/parts:
+## Table of components/parts:
 
+| S.No.| Components or parts used| Mechanism                                           | Links 
+| ---- | ------------------------|-----------                                          |-------
+|   1. |  Arduino Mega           |It is a micro-controller device used to control other devices|https://www.elprocus.com/arduino-basics-and-design/
+|   2. |  IR sensor              |It works by creating Infrared radiation to sense its surroundings 
+|   3. | DC motor                |The principle of electric motor is when a current carrying conductor is placed in a magnetic field it experiences a force|https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html
+|4.    | Relay                   |It is a switch operated by a relatively small electric current that can turn on or off a much larger electric current
+|5.    |Potentiometer            |It works on the principle that the a wire having uniform area of cross section and uniform composition,the potential drop is directly proportional to the length of wire
+|6.    |Breadboard               |It is a base that can is used to build and test electronic circuits
+|7.    |Servo motor              |It works on the principle of Pulse width modulation
+|8.    |Stepper motor            |It works on the principle of attraction and repulsion of magnets|http://www.wikiforu.com/2011/11/stepper-motor-construction-working-and.html
+|9.    |Wheels                   |Wheels helps in the motion of the bot
+|10.   |Connecting wires         |It is used to connect the circuits
+|11.   |Switches                 |It is used to control the circuits
+## Description of the components used 
+### Arduino Mega
+Arduino is a open source software and hardware company. It manufactures micro-controller used to control various devices with the help of the input and output analogue and digital pins.
 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Arduino_Uno_-_R3.jpg/220px-Arduino_Uno_-_R3.jpg) 
 
-| S.No.         | Components or parts used | Mechanism | Links |
-| ------------- | ------------------------ |-----------|-------|
-| Wheels/       | Content Cell             |           |       |
-| Content Cell  | Content Cell             |           |       |
-## Description of the components used
+### IR Sensor
+The infrared sensors are the sensors that detect or measure infrared radiation or change in the radiation from outer source or inbuilt source.
+
+![](http://www.geeetech.com/wiki/images/5/51/IR_2.jpg)
+
+### Servo Motor
+A Servo Motor is a device used precisely to control the motion with the help of some sensors like IR Sensor.
+
+![](https://vignette.wikia.nocookie.net/wasteland/images/e/e8/Servo_Motor.jpg/revision/latest?cb=20170726185613)   
+### DC Motor
+It is a device which is used to convert Direct current into mechanical energy.
+
+![](https://upload.wikimedia.org/wikipedia/commons/f/f4/DC_Motor.jpg)
 ## Market solutions available
 The solutions available in market right now are as follows:
 1. https://www.amazon.in/Engineering-Building-Mechanics-Educational-Collection/dp/B071ZDC2Z7/ref=sr_1_17?s=toys&ie=UTF8&qid=1548861108&sr=1-17&keywords=drilling+toys
