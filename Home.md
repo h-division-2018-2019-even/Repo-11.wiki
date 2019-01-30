@@ -9,6 +9,20 @@ Mini Exavactor: Mini Digger
 Mining Drozer : Moves material from one point to another.
 https://www.youtube.com/watch?v=FQZZBF3viI4
 ## DIY Projects
+1. Bluetooth Controlled Arduino Grabber Exacvation Robot
+https://www.youtube.com/watch?v=DY3uYSDCkQk
+
+2. Robotic Arm 4 Axis
+https://www.youtube.com/watch?v=bYcbU8aQ2Js
+
+3. WiFi Robotic Car 
+https://www.youtube.com/watch?v=2AL7HfiRlp4
+
+4. Bluetooth Controlled Robot 
+https://www.youtube.com/watch?v=uT3VVw_Hr0w
+
+5. Excavation Robot 
+https://www.youtube.com/watch?v=EBHRuSQcqbc
 ## Mechanisms
 ##Table of components/parts:
 
