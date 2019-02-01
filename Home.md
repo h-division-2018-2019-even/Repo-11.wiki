@@ -1,12 +1,19 @@
 # Pertinent Information
 
 ## Introduction
-With the advancement in science and technology excavation is a major part that plays role which helps us to study the archaeological sites, unknown places soil
+With the advancement in science and technology excavation is a major part that plays a role which helps us to study the archaeological sites, dangerous places in space where it is too risky for a person to go. With the help of excavation robots, it reduces the risk factor and also increases the efficiency of space work. 
+
 ## Existing solutions to the given problem
-Below are some of the existing solutions to the given problem
-Mini Evacuation Robot: It is more safer to remove material from point A to point B without going to the caution area.
-Mini Exavactor: Mini Digger
-Mining Drozer : Moves material from one point to another.
+Below are some of the existing solutions to the for space entry & collection of material using excavation rob
+
+Mini Evacuation Robot: It is a robotically controlled unit for space entry. It collects the material in silos and culverts
+in the digester and transferred to long suction pipe. 
+
+Mini Excavator: It is based on mini excavator attached with a digger along with blade and suction pump at its lower end. 
+The digger collects the material to the blade and it is transferred from the suction intel to the back of the robot from where is further moved.
+
+Mining Drozer: It is a mini bulldozer of 15 hp diesel driven unit controlled remotely. it helps in maneuvering the material from one point to another with its wide blade attached to the lower end of its part.
+
 https://www.youtube.com/watch?v=FQZZBF3viI4
 ## DIY Projects
 1. Bluetooth Controlled Arduino Grabber Exacvation Robot
