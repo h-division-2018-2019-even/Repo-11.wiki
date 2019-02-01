@@ -38,7 +38,8 @@ https://www.youtube.com/watch?v=d5hvPZNgmVs&pbjreload=10
 
 | S.No.         | Components or parts used | Working/Mechanism         | Links |
 | ------------- | ------------------------ |---------------------------|-------|
-| 1             | Arduino                  |The Arduino Uno board is a microcontroller based on the ATmega328. It has 14 digital input/output pins in which 6 can be used as PWM outputs, a 16 MHz ceramic resonator, an ICSP header, a USB connection, 6 analog inputs, a power jack and a reset button. This contains all the required support needed for microcontroller.|https://www.edgefx.in/arduino-uno-board-tutorial-and-its-applications/|
+| 1             | Arduino                  |Arduino is open source hardware and software company which manufactures microcontrollers and microcontroller kits used to sense and control objects both digitally and physically.It has digital inputs and outputs pins, USB connection etc. which is simply connected with the computer using USB cable in order to get started.|https://www.edgefx.in/arduino-uno-board-tutorial-and-its-applications/
+https://en.wikipedia.org/wiki/Arduino|
 |2.|60 or 30RPM DC Motor |A geared DC Motor has a gear assembly attached to the motor. The speed of motor is counted in terms of rotations of the shaft per minute and is termed as RPM .The gear assembly helps in increasing the torque and reducing the speed.|https://www.engineersgarage.com/insight/how-geared-dc-motor-works|
 |3.|Servo Motor|A servo motor is an electrical device which can push or rotate an object with great precision. If you want to rotate and object at some specific angles or distance.|https://circuitdigest.com/article/servo-motor-basics|
 |4.|Stepper Motor|The stepper motor uses the theory of operation for magnets to make the motor shaft turn a precise distance when a pulse of electricity is provided|https://www.elprocus.com/stepper-motor-types-advantages-applications/|
