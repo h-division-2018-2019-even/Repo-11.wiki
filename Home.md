@@ -45,15 +45,22 @@ https://www.youtube.com/watch?v=d5hvPZNgmVs&pbjreload=10
 
 | S.No.         | Components or parts used | Working/Mechanism         | Links |
 | ------------- | ------------------------ |---------------------------|-------|
-| 1             | Arduino                  |Arduino is open source hardware and software company which manufactures microcontrollers and microcontroller kits used to sense and control objects both digitally and physically.It has digital inputs and outputs pins, USB connection etc. which is simply connected with the computer using USB cable in order to get started.|https://www.edgefx.in/arduino-uno-board-tutorial-and-its-applications/ https://en.wikipedia.org/wiki/Arduino|
-|2.|60 or 30RPM DC Motor |A geared DC Motor has a gear assembly attached to the motor. The speed of motor is counted in terms of rotations of the shaft per minute and is termed as RPM .The gear assembly helps in increasing the torque and reducing the speed.|https://www.engineersgarage.com/insight/how-geared-dc-motor-works|
+| 1             | Arduino                  |Arduino has digital inputs and outputs pins, USB connection etc. which is simply connected with the computer using USB cable in order to get started.|https://www.edgefx.in/arduino-uno-board-tutorial-and-its-applications/|
+|2.|60 or 30RPM DC Motor |A geared DC motor has a gear assembly attached to the motor. The speed of the DC motor is counted in terms of RPM (Rotations of the shaft per minute. DC motor helps to increases the torque and reduces the speed, with proper combinations of the gears any the speed can be reduced to any desirable amount.|https://www.engineersgarage.com/insight/how-geared-dc-motor-works|
 |3.|Servo Motor|A servo motor is an electrical device which can push or rotate an object with great precision. If you want to rotate and object at some specific angles or distance.|https://circuitdigest.com/article/servo-motor-basics|
-|4.|Stepper Motor|The stepper motor uses the theory of operation for magnets to make the motor shaft turn a precise distance when a pulse of electricity is provided|https://www.elprocus.com/stepper-motor-types-advantages-applications/|
+|4.|Stepper Motor|The stepper motor is a brushless electric motor. It doesn’t require any feedback mechanism to work. It used the principle of magnets to make motor shaft turn a precise distance when an electric pulse is applied. |https://www.elprocus.com/stepper-motor-types-advantages-applications/|
 |5.|Gears|Gears are used for transmitting power from one part of a machine to another.|https://www.explainthatstuff.com/gears.html|
 |6.|IR Sensor|An infrared  sensor circuit is one of the basic and popular sensor module in an electronic device. This sensor is analogous to human’s visionary senses, which can be used to detect obstacles and it is one of the common applications in real time.|https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/|
 |7.|2 Channel Relay|A relay is an electromagnetic switch operated by a relatively small electric current that can turn on or off a much larger electric current. The heart of a relay is an electromagnet |https://www.explainthatstuff.com/howrelayswork.html|
 |8.|Potentiometer|The Potentiometer is an electric instrument that used to measure the EMF (electro motive force) of a given cell, the internal resistance of a cell. And also it is used to compare EMFs of different cells. It can also use as a variable resistor in most of the applications.|https://www.elprocus.com/potentiometer-construction-working-and-applications/|
 ## Description of the components used
+### Arduino 
+Arduino is open source hardware and Software Company which manufactures microcontrollers and microcontroller kits used to sense and control objects both digitally and physically
+
+![](http://www.geeetech.com/wiki/images/3/35/ArduinoMega2560_R3_Front.jpg)
+### DC Motor
+A DC motor is a rotary electrical machine that convert direct current into mechanical energy.
+![](https://images-na.ssl-images-amazon.com/images/I/41dtaWJh9LL._SX425_.jpg)
 ## Market solutions available
 The solutions available in market right now are as follows:
 1. https://www.amazon.in/Engineering-Building-Mechanics-Educational-Collection/dp/B071ZDC2Z7/ref=sr_1_17?s=toys&ie=UTF8&qid=1548861108&sr=1-17&keywords=drilling+toys
