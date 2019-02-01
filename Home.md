@@ -47,8 +47,7 @@ https://www.youtube.com/watch?v=d5hvPZNgmVs&pbjreload=10
 | ------------- | ------------------------ |---------------------------|-------|
 | 1             | Arduino                  |Arduino has digital inputs and outputs pins, USB connection etc. which is simply connected with the computer using USB cable in order to get started.|https://www.edgefx.in/arduino-uno-board-tutorial-and-its-applications/|
 |2.|60 or 30RPM DC Motor |A geared DC motor has a gear assembly attached to the motor. The speed of the DC motor is counted in terms of RPM (Rotations of the shaft per minute. DC motor helps to increases the torque and reduces the speed, with proper combinations of the gears any the speed can be reduced to any desirable amount.|https://www.engineersgarage.com/insight/how-geared-dc-motor-works|
-|3.|Servo Motor|The servo motor is made by gathering of four things: a normal DC motor, a gear reduction unit, a position-sensing device and a control circuit.
-DC motors allows for precise control of angular position(DC motors whose speed is slowly lowered by the gears)
+|3.|Servo Motor|The servo motor is made by gathering of four things: a normal DC motor, a gear reduction unit, a position-sensing device and a control circuit.DC motors allows for precise control of angular position(DC motors whose speed is slowly lowered by the gears)
 |https://www.elprocus.com/servo-motor/|
 |4.|Stepper Motor|The stepper motor is a brushless electric motor. It doesn’t require any feedback mechanism to work. It used the principle of magnets to make motor shaft turn a precise distance when an electric pulse is applied. |https://www.elprocus.com/stepper-motor-types-advantages-applications/|
 |5.|Gears|Gears are used for transmitting power from one part of a machine to another.|https://www.explainthatstuff.com/gears.html|
