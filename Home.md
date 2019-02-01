@@ -17,43 +17,51 @@ Mining Drozer: It is a mini bulldozer of 15 hp diesel driven unit controlled rem
 https://www.youtube.com/watch?v=FQZZBF3viI4
 ## DIY Projects
 1. Bluetooth Controlled Arduino Grabber Exacvation Robot
+
 https://www.youtube.com/watch?v=DY3uYSDCkQk
 
 2. Robotic Arm 4 Axis
+
 https://www.youtube.com/watch?v=bYcbU8aQ2Js
 
 3. WiFi Robotic Car 
+
 https://www.youtube.com/watch?v=2AL7HfiRlp4
 
 4. Bluetooth Controlled Robot 
+
 https://www.youtube.com/watch?v=uT3VVw_Hr0w
 
 5. Excavation Robot 
+
 https://www.youtube.com/watch?v=EBHRuSQcqbc
 
 6. Controlling Motor drive using Arduino
+
 https://create.arduino.cc/projecthub/adamsstephen/controlling-an-l9100-motor-driver-board-using-arduino-cc5618?ref=platform&ref_id=424_trending___&offset=8
 
 7. Coustom LEGO Graveyard Excavation 
+
 https://www.youtube.com/watch?v=d5hvPZNgmVs&pbjreload=10
 
-8. 
 ## Mechanisms
 ### Table of components/parts:
-
 
 
 | S.No.         | Components or parts used | Working/Mechanism         | Links |
 | ------------- | ------------------------ |---------------------------|-------|
 | 1             | Arduino                  |Arduino has digital inputs and outputs pins, USB connection etc. which is simply connected with the computer using USB cable in order to get started.|https://www.edgefx.in/arduino-uno-board-tutorial-and-its-applications/|
 |2.|60 or 30RPM DC Motor |A geared DC motor has a gear assembly attached to the motor. The speed of the DC motor is counted in terms of RPM (Rotations of the shaft per minute. DC motor helps to increases the torque and reduces the speed, with proper combinations of the gears any the speed can be reduced to any desirable amount.|https://www.engineersgarage.com/insight/how-geared-dc-motor-works|
-|3.|Servo Motor|The servo motor is made by gathering of four things: a normal DC motor, a gear reduction unit, a position-sensing device and a control circuit.DC motors allows for precise control of angular position(DC motors whose speed is slowly lowered by the gears)
-|https://www.elprocus.com/servo-motor/|
+|3.|Servo Motor|The servo motor is made by gathering of four things: a normal DC motor, a gear reduction unit, a position-sensing device and a control circuit.DC motors allows for precise control of angular position(DC motors whose speed is slowly lowered by the gears)|https://www.elprocus.com/servo-motor/|
 |4.|Stepper Motor|The stepper motor is a brushless electric motor. It doesn’t require any feedback mechanism to work. It used the principle of magnets to make motor shaft turn a precise distance when an electric pulse is applied. |https://www.elprocus.com/stepper-motor-types-advantages-applications/|
 |5.|Gears|Gears are used for transmitting power from one part of a machine to another.|https://www.explainthatstuff.com/gears.html|
 |6.|IR Sensor|An IR sensor is a sensing device which detects Infrared radiation falling on in. It consists of couple of Infrared LED and a photodiode which are basically called as photo-coupler. The IR LED emits IR radiation and the reception and the intensity of reception detected by the photo diode give the desire output programmed for it.|https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/|
 |7.|2 Channel Relay|A relay is defined as an electrically operated switch, it is mainly used when there is low power    signal Or when various circuits should be controlled by one signal. |https://www.explainthatstuff.com/howrelayswork.html|
 |8.|Potentiometer|Potentiometer is manually changeable resistor which consists of 3 terminals, 2 of the terminals are connected to ends of resistive elements, and the 3rd terminal is connected to the movable contact called as “wiper” which moves over the resistive element. The position of the wiper manages the output voltage.|http://www.resistorguide.com/potentiometer/|
+|9.|Switches|It controls the circuits by opening and closing when needed|
+|10.|Breadboard|It is a construction base on which connections are made without soldering|https://en.wikipedia.org/wiki/Breadboard|
+|11.|Connecting Wires|It helps to connect the circuits and the relevant parts|
+|12.|Wheels|It helps us to overcome the friction force and help in the motion of the excavation bot|
 ## Description of the components used
 ### Arduino 
 Arduino is open source hardware and Software Company which manufactures microcontrollers and microcontroller kits used to sense and control objects both digitally and physically
