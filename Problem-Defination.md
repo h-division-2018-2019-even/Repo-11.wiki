@@ -13,20 +13,20 @@
 
 |Sl.No| Answer | O | C | F |
 |--------|----------|----|----|----|
-|1.| 
-|2.|
-|3.|
+|1.|  | ✔ |  |  |
+|2.| It should be used for collecting & moving data | ✔ |  |  |
+|3.| It should collect mud, sand & gravels| ✔ |  |  |
 |4.|
-|5.|
-|6.|
-|7.|
-|8.|
-|9.|
-|10.|
-|11.|
-|12.|
+|5.| The weight of bot should be 4kgs|  | ✔ |  |
+|6.| It size should be 2*2.5ft |  | ✔ |  |
+|7.| The bot should cost Rs4000-5000 |  | ✔ |  |
+|8.| Bot will be used once a week |  | ✔ |  |
+|9.| It should be controlled remotely |  | | ✔ |
+|10.| It should run on battery |  |  | ✔ |
+|11.| Yes, it should have power backup |  | | ✔ |
+|12.| It should have the capacity of 5 cubic inch |  |  | ✔ |
 
-## 1.5 List of Objectives
+## 1.3 List of Objectives
 
 |Sl.no| Objective|
 |-----|-------|
