@@ -1,19 +1,32 @@
 # PROBLEM DEFINITION
 
-## Question & Answer
+## 1.1 Question 
 
-|Sl.No |Question Such As| Question helps the designer to | Answer |
-|--------|-----------|-----------|----------|
-|1.|Where the bot Should be used?|Objective| |
-|2.|For what kind of Excavation purpose it will be used ?|Objective| | 
-|3.|What type of material it will excavate?| Objective| |
-|4.|What is the aspect to be kept in mind for safety?|Objective| |
-|5.|What will be the weight of the bot?| Constrain| |
-|6.|What should be the size of bot?| Constrain|  |
-|7.|What is total cost required?| Constrain|  |
-|8.|How often bot will be used?| Constrain|  |
-|9.|How it should be controlled?| Function|  |
-|10.|Should bot run on battery or electricity?| Function|  |
-|11.|Should it have battery Backup?| Fuction|  |
-|12.|How it can give you the required output?| Function|  |
-|13.|What should be the capacity of the bot?| Fucntion|  |
+| Objective | Constrain | Function |
+|-------------------|-----------|----------|
+|1. Where the bot Should be used?|5. What will be the weight of the bot?| 9. How it should be controlled?|
+|2. For what kind of Excavation purpose it will be used ?|6. What should be the size of bot?|10. What should be its driving force?| 
+|3. What type of material it will excavate?|7. What is total cost required?| 11. How it can give you the required output?|
+|4. What is the aspect to be kept in mind for safety? |8. How often bot will be used?|12. What should be the capacity of the bot?|
+
+## 1.2 Analysis & answer
+
+|Sl.No| Answer | O | C | F |
+|--------|----------|----|----|----|
+|1.| 
+|2.|
+|3.|
+|4.|
+|5.|
+|6.|
+|7.|
+|8.|
+|9.|
+|10.|
+|11.|
+|12.|
+
+
+
+
+
