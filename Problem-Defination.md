@@ -32,7 +32,7 @@
 |15.|Yes, it should have power backup|||✔|
 |16.|It should have the capacity of 5 cubic inch|||✔|
 |17.|The bot can be operated for 3-4 hours|||✔|
-|18.||
+|18.|||✔|
 
 ## 1.3 List of Objectives
 
